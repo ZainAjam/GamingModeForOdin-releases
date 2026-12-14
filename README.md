@@ -6,14 +6,151 @@ one app at a time, and puts the Odin's settings in a control panel you open by h
 An unofficial app, not made or supported by AYN. This repository holds public releases only, not
 the source code.
 
-## Features
+![The Game tab over a game](screenshots/game-settings.jpg)
 
-- A control panel for Wi-Fi, Bluetooth, brightness, volume, performance, fan, controls and display
-- A Game tab while a game is open: settings kept per game, screenshots and recording, a dark AFK
-  screen, key mapping and performance figures
-- Your choice of home launcher, including a built-in one made for the d-pad
-- One app at a time, with a warning before closing; hidden system bars
-- Wi-Fi sleep while the screen is off, an app manager, and a factory reset
+- [Setup](#setup)
+- [Control panel](#control-panel)
+- [Game tab](#game-tab)
+- [Home button and closing apps](#home-button-and-closing-apps)
+- [Home screen](#home-screen)
+- [Settings and app manager](#settings-and-app-manager)
+- [Behind the scenes](#behind-the-scenes)
+- [Requirements](#requirements), [install](#download-and-install) and [removal](#before-you-install)
+
+## Setup
+
+On first run, eight short steps turn the Odin into a console. Everything chosen here can be changed
+later, and setup can be run again from settings. Choosing Handheld Launcher adds a step for how it
+looks.
+
+| What you get | Permissions, with the reason for each |
+|---|---|
+| ![Welcome](screenshots/setup-welcome.jpg) | ![Permissions](screenshots/setup-permissions.jpg) |
+
+| Your home launcher | Kiosk mode and hidden bars |
+|---|---|
+| ![Choose a home launcher](screenshots/setup-launcher.jpg) | ![Kiosk mode](screenshots/setup-kiosk.jpg) |
+
+| Home button behaviour | Wi-Fi sleep |
+|---|---|
+| ![Home button](screenshots/setup-home-button.jpg) | ![Wi-Fi sleep](screenshots/setup-wifi-sleep.jpg) |
+
+A last page sums up your choices before you finish.
+
+![Summary of choices](screenshots/setup-ready.jpg)
+
+## Control panel
+
+Hold **Home** to open it over whatever is running. It works by touch or with the controller:
+**L1/R1** change tabs, and **B** or a tap outside closes it. The top shows the time, date and
+battery. The volume buttons show their own bar at the bottom of the screen.
+
+| Tab | What is in it |
+|---|---|
+| **Quick** | Wi-Fi and its networks, Bluetooth and its devices, USB connection notification, brightness, media, notification and alarm volume |
+| **Power** | Performance mode, fan (including a custom speed), charging separation, charging LED |
+| **Controls** | Controller style, L2/R2 mode, M1 and M2 buttons, joystick calibration and gamepad test, virtual mouse, vibration and its strength |
+| **Display** | Saturation, force landscape, keep screen on, video output options, stick lights with colour and brightness |
+| **Apps** | Home launcher, all Odin settings, Android settings, Gaming Mode settings |
+
+| Quick | Power |
+|---|---|
+| ![Quick tab](screenshots/panel-quick.jpg) | ![Power tab](screenshots/panel-power.jpg) |
+
+| Controls | Display |
+|---|---|
+| ![Controls tab](screenshots/panel-controls.jpg) | ![Display tab](screenshots/panel-display.jpg) |
+
+| Apps |
+|---|
+| ![Apps tab](screenshots/panel-apps.jpg) |
+
+## Game tab
+
+Shown only while a game is open, and coloured to match your stick lights.
+
+- **This game:** performance, fan, controller style and L2/R2 mode kept for each game. They apply
+  while the game is in front and your usual settings come back when you leave.
+- **Capture:** screenshot, screen recording with the game's sound (saved to Movies), and
+  Streamlabs for live streaming.
+- **While playing:** AFK dark screen, No alerts, and Speed up (ends background apps).
+- **Key mapping:** turns buttons and sticks into touches, for games played by touch.
+- **Sharing layouts:** export and import your layouts.
+- **Right now:** FPS, CPU, temperature and memory, also as a floating counter.
+- **How these work:** a short guide on the device.
+
+| Settings per game, and capture | While playing |
+|---|---|
+| ![Per-game settings](screenshots/game-settings.jpg) | ![Capture and while playing](screenshots/game-while-playing.jpg) |
+
+| Key mapping | Sharing layouts and performance figures |
+|---|---|
+| ![Key mapping](screenshots/game-key-mapping.jpg) | ![Sharing layouts and performance figures](screenshots/game-figures.jpg) |
+
+The floating counter stays in the corner while you play. The volume bar shows when you press a
+volume button.
+
+![Floating counter and volume bar](screenshots/counter-volume.jpg)
+
+### Key mapping editor
+
+Add buttons, a left or right stick, or a camera stick, drag each onto the spot it should touch,
+then Save. Each game can have several layouts. The sticks, d-pad and analog triggers still reach
+the game as controller input too.
+
+![Key mapping editor](screenshots/mapping-editor.jpg)
+
+### AFK screen
+
+Darkens the screen while the game keeps running. Press **A** three times, quickly, to come back.
+
+![AFK screen](screenshots/afk.jpg)
+
+## Home button and closing apps
+
+- **One press** goes to your launcher. **Holding** it opens the control panel. The guide button on
+  an external controller does the same.
+- **One app at a time** (on by default): pressing Home in an app closes it. Launchers and
+  Android and Odin settings are never closed, and apps with a background service, such as file
+  sync, keep running without their window.
+- **Ask before closing** (on by default): because unsaved progress is lost. **Cancel** or **B**
+  returns to the app.
+- **Recent apps** (with one app at a time off): press Home twice. Left and right choose, **A**
+  opens, up closes an app and **Close all** closes them all. By touch, tap to open and swipe up to
+  close.
+
+| Ask before closing | Recent apps |
+|---|---|
+| ![Close app prompt](screenshots/close-prompt.jpg) | ![Recent apps](screenshots/recents.jpg) |
+
+## Home screen
+
+The device boots into the home launcher you choose, such as ES-DE or the Odin Launcher. Or use the
+built-in **Handheld Launcher**: the time, date, network, battery and a grid of apps, made for the
+d-pad. **A** opens an app; holding **A**, or **Start**, hides it or shows its info. Its look can be
+changed in settings.
+
+![Handheld Launcher](screenshots/launcher.jpg)
+
+## Settings and app manager
+
+**Settings** covers kiosk mode, the home launcher, the home screen, the Home button, Wi-Fi sleep,
+running setup again and **Factory reset**, which puts the device back as it was before setup.
+
+![Settings](screenshots/settings.jpg)
+
+The **app manager** turns off apps you do not use, grouped by how safe that is. Parts the device
+needs are locked.
+
+![App manager](screenshots/app-manager.jpg)
+
+## Behind the scenes
+
+- **Kiosk mode** (on by default): no notification shade.
+- **Hidden bars** (on by default): no status or navigation bar. Swipes along the bottom edge are
+  switched off; Home and Back on the controller keep working.
+- **Wi-Fi sleep:** on battery, Wi-Fi turns off after the screen has been off for a set time
+  (5 minutes to begin with) and back on when you wake the device.
 
 ## Requirements
 

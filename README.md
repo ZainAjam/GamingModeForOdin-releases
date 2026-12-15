@@ -68,10 +68,10 @@ The top shows the time, date and:
 
 | Tab | What is in it |
 |---|---|
-| **Quick** | Airplane mode, Wi-Fi and its networks, Bluetooth and its devices, USB connection notification, Quick Share, brightness, media, notification and alarm volume, do not disturb |
+| **Quick** | Do not disturb and airplane mode, then brightness and the media, notification and alarm volume, then Wi-Fi and its networks, Bluetooth and its devices, USB connection notification and Quick Share |
 | **Power** | Performance mode, fan (including a custom speed), battery saver, charging separation, charging LED |
 | **Controls** | Controller style, L2/R2 mode, M1 and M2 buttons, joystick calibration and gamepad test, virtual mouse, vibration and its strength (a short buzz lets you try each level) |
-| **Display** | Saturation, auto-rotate, force landscape, keep screen on, night light, dark theme, colour inversion, video output options, stick lights: brightness, and a switch, colour and saturation for each of the left and right stick and handle |
+| **Display** | Saturation, auto-rotate, force landscape, keep screen on, night light, dark theme, colour inversion, video output options, an **Ambient LED** pop-up for the stick and handle lights: a colour dial, the usual colours, which lights to change, brightness and saturation. It opens over whatever is open and works from the d-pad (press A on the dial or a slider, then use the d-pad) |
 | **Apps** | Home launcher, Android settings, Odin settings, Gaming mode settings |
 
 | Quick | Power |
@@ -197,9 +197,9 @@ installed; open it again as usual. The page also shows your version and the chan
 ## Download and install
 
 Get the APK from [Releases](https://github.com/ZainAjam/GamingModeForOdin-releases/releases),
-install it, open it and follow setup. The current version is **1.5.1**.
+install it, open it and follow setup. The current version is **1.6**.
 
-Version 1.1 has no update button: download 1.5.1 and install it over your copy, once. Your settings are
+Version 1.1 has no update button: download 1.6 and install it over your copy, once. Your settings are
 kept. From then on, update from **Settings → About**.
 
 If you have a test copy signed with a different key, remove it first: run **Factory reset** in its

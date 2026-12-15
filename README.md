@@ -166,6 +166,8 @@ setup. With the d-pad, **Right** from the menu goes to the top of the page.
 
 ![Settings](screenshots/settings.jpg)
 
+![App management](screenshots/app-management.jpg)
+
 **App management** has two parts. **Enable or disable apps** turns off apps you do not use, grouped by
 how safe that is; parts the device needs are locked. **Apps to never close** picks the apps that
 Home and Close all leave running, such as a music player.

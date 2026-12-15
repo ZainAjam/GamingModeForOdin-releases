@@ -197,9 +197,9 @@ installed; open it again as usual. The page also shows your version and the chan
 ## Download and install
 
 Get the APK from [Releases](https://github.com/ZainAjam/GamingModeForOdin-releases/releases),
-install it, open it and follow setup. The current version is **1.5**.
+install it, open it and follow setup. The current version is **1.5.1**.
 
-Version 1.1 has no update button: download 1.5 and install it over your copy, once. Your settings are
+Version 1.1 has no update button: download 1.5.1 and install it over your copy, once. Your settings are
 kept. From then on, update from **Settings → About**.
 
 If you have a test copy signed with a different key, remove it first: run **Factory reset** in its

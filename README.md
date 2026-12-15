@@ -196,7 +196,7 @@ installed; open it again as usual. The page also shows your version and the chan
 
 ## Download and install
 
-Get the APK from [Releases](https://github.com/ZainAjam/GamingModeForAndroidHandhelds-releases/releases),
+Get the APK from [Releases](https://github.com/ZainAjam/GamingModeForOdin-releases/releases),
 install it, open it and follow setup. The current version is **1.5**.
 
 Version 1.1 has no update button: download 1.5 and install it over your copy, once. Your settings are

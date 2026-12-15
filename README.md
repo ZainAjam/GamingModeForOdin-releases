@@ -1,4 +1,4 @@
-# Gaming Mode for Android Handhelds
+# Gaming Mode for Odin
 
 Turns an AYN Odin 2 Pro into a console-like device: it boots into the launcher you choose, runs
 one app at a time, and puts the Odin's settings in a control panel you open by holding Home.
@@ -20,7 +20,7 @@ the source code.
 
 ## Setup
 
-On first run, eight short steps turn the Odin into a console. Everything chosen here can be changed
+On first run, a few short steps turn the Odin into a console. Everything chosen here can be changed
 later, and setup can be run again from **Settings → Reset**. Choosing Game Mode Launcher adds a step
 for how it looks.
 
@@ -28,13 +28,16 @@ for how it looks.
 |---|---|
 | ![Welcome](screenshots/setup-welcome.jpg) | ![Permissions](screenshots/setup-permissions.jpg) |
 
-| Your home launcher | Kiosk mode and hidden bars |
+| Your home launcher | Home button behaviour |
 |---|---|
-| ![Choose a home launcher](screenshots/setup-launcher.jpg) | ![Kiosk mode](screenshots/setup-kiosk.jpg) |
+| ![Choose a home launcher](screenshots/setup-launcher.jpg) | ![Home button](screenshots/setup-home-button.jpg) |
 
-| Home button behaviour | Wi-Fi sleep |
-|---|---|
-| ![Home button](screenshots/setup-home-button.jpg) | ![Wi-Fi sleep](screenshots/setup-wifi-sleep.jpg) |
+Setup also asks about **Fullscreen mode** (no notification shade, status bar or navigation bar) and
+**Wi-Fi sleep**.
+
+| Wi-Fi sleep |
+|---|
+| ![Wi-Fi sleep](screenshots/setup-wifi-sleep.jpg) |
 
 A last page sums up your choices before you finish.
 
@@ -57,9 +60,9 @@ lights. The volume buttons show their own bar at the bottom of the screen.
 
 The top shows the time, date and:
 
-- **Network:** Wi-Fi signal strength or Ethernet, off or not connected, and orange when there is no
-  internet.
-- **Bluetooth:** off, on, or connected (a dot either side).
+- **Network:** Wi-Fi signal strength or Ethernet, not connected, and orange when there is no
+  internet. Left out while Wi-Fi is off.
+- **Bluetooth:** on, or connected (a dot either side). Left out while Bluetooth is off.
 - **Battery:** a bolt while charging, and a plug when on power without charging, as with charging
   separation.
 
@@ -68,8 +71,8 @@ The top shows the time, date and:
 | **Quick** | Wi-Fi and its networks, Bluetooth and its devices, USB connection notification, brightness, media, notification and alarm volume |
 | **Power** | Performance mode, fan (including a custom speed), charging separation, charging LED |
 | **Controls** | Controller style, L2/R2 mode, M1 and M2 buttons, joystick calibration and gamepad test, virtual mouse, vibration and its strength (a short buzz lets you try each level) |
-| **Display** | Saturation, force landscape, keep screen on, video output options, stick lights with colour and brightness |
-| **Apps** | Home launcher, all Odin settings, Android settings, Gaming Mode settings |
+| **Display** | Saturation, force landscape, keep screen on, video output options, stick lights with colour, brightness and a switch each for the left and right stick and handle |
+| **Apps** | Home launcher, Android settings, Odin settings, Gaming Mode settings |
 
 | Quick | Power |
 |---|---|
@@ -85,12 +88,15 @@ The top shows the time, date and:
 
 ## Game tab
 
-Shown only while a game is open, in orange.
+Shown while a game is open, in orange. If a screen recording is still running after you leave the
+game, the tab stays with just **Stop recording**.
 
+- **Close current game:** at the very top, closes the game on the spot.
 - **This game:** performance, fan, controller style and L2/R2 mode kept for each game. They apply
   while the game is in front and your usual settings come back when you leave.
-- **Capture:** screenshot, screen recording with the game's sound (saved to Movies), and
-  Streamlabs for live streaming.
+- **Capture:** screenshot and screen recording with the game's sound (saved to Movies). While
+  recording, the stick lights pulse red (never in the video) and a red dot can show in the top left
+  corner (it is part of the video). Each has its own switch.
 - **While playing:** AFK dark screen, No alerts, and Speed up (ends background apps).
 - **Key mapping:** turns buttons and sticks into touches, for games played by touch.
 - **Sharing layouts:** export and import your layouts.
@@ -120,7 +126,8 @@ the game as controller input too.
 
 ### AFK screen
 
-Darkens the screen while the game keeps running. Press **A** three times, quickly, to come back.
+Darkens the screen while the game keeps running. Press **A** three times, quickly, to come back. It
+ends by itself if you leave the game.
 
 ![AFK screen](screenshots/afk.jpg)
 
@@ -152,14 +159,16 @@ changed in settings.
 
 ## Settings and app manager
 
-**Settings** covers kiosk mode, the home launcher, the home screen, the Home button and Wi-Fi sleep.
+**Settings** covers Fullscreen mode, the home launcher, the home screen, the Home button, app
+management and Wi-Fi sleep. Like the control panel, it takes the colour of your stick lights.
 **Reset** has running setup again and **Factory reset**, which puts the device back as it was before
 setup. With the d-pad, **Right** from the menu goes to the top of the page.
 
 ![Settings](screenshots/settings.jpg)
 
-The **app manager** turns off apps you do not use, grouped by how safe that is. Parts the device
-needs are locked.
+**App management** has two parts. **Enable or disable apps** turns off apps you do not use, grouped by
+how safe that is; parts the device needs are locked. **Apps to never close** picks the apps that
+Home and Close all leave running, such as a music player.
 
 ![App manager](screenshots/app-manager.jpg)
 
@@ -173,9 +182,8 @@ installed; open it again as usual. The page also shows your version and the chan
 
 ## Behind the scenes
 
-- **Kiosk mode** (on by default): no notification shade.
-- **Hidden bars** (on by default): no status or navigation bar. Swipes along the bottom edge are
-  switched off; Home and Back on the controller keep working.
+- **Fullscreen mode** (on by default): no notification shade, status bar or navigation bar. Swipes
+  along the bottom edge are switched off; Home and Back on the controller keep working.
 - **Wi-Fi sleep:** on battery, Wi-Fi turns off after the screen has been off for a set time
   (5 minutes to begin with) and back on when you wake the device.
 
@@ -187,9 +195,9 @@ installed; open it again as usual. The page also shows your version and the chan
 ## Download and install
 
 Get the APK from [Releases](https://github.com/ZainAjam/GamingModeForAndroidHandhelds-releases/releases),
-install it, open it and follow setup. The current version is **1.3**.
+install it, open it and follow setup. The current version is **1.4**.
 
-Version 1.1 has no update button: download 1.3 and install it over your copy, once. Your settings are
+Version 1.1 has no update button: download 1.4 and install it over your copy, once. Your settings are
 kept. From then on, update from **Settings → About**.
 
 If you have a test copy signed with a different key, remove it first: run **Factory reset** in its

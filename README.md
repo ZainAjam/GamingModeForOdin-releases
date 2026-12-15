@@ -8,20 +8,21 @@ the source code.
 
 ![The Game tab over a game](screenshots/game-settings.jpg)
 
-- [Setup](#setup)
+- [Setup](#setup) and [controls guide](#controls-guide)
 - [Control panel](#control-panel)
 - [Game tab](#game-tab)
 - [Home button and closing apps](#home-button-and-closing-apps)
 - [Home screen](#home-screen)
 - [Settings and app manager](#settings-and-app-manager)
+- [Updates](#updates)
 - [Behind the scenes](#behind-the-scenes)
 - [Requirements](#requirements), [install](#download-and-install) and [removal](#before-you-install)
 
 ## Setup
 
 On first run, eight short steps turn the Odin into a console. Everything chosen here can be changed
-later, and setup can be run again from settings. Choosing Handheld Launcher adds a step for how it
-looks.
+later, and setup can be run again from **Settings → Reset**. Choosing Game Mode Launcher adds a step
+for how it looks.
 
 | What you get | Permissions, with the reason for each |
 |---|---|
@@ -39,17 +40,34 @@ A last page sums up your choices before you finish.
 
 ![Summary of choices](screenshots/setup-ready.jpg)
 
+## Controls guide
+
+After setup, a short guide shows where the Odin 2's buttons are and what they do, starting with
+Home. **L1/R1** turn the pages and it can be skipped. Open it again from **Settings → Overview**.
+
+| The buttons | The Home button |
+|---|---|
+| ![Meet your Odin 2](screenshots/guide-controls.jpg) | ![What the Home button does](screenshots/guide-home.jpg) |
+
 ## Control panel
 
 Hold **Home** to open it over whatever is running. It works by touch or with the controller:
-**L1/R1** change tabs, and **B** or a tap outside closes it. The top shows the time, date and
-battery. The volume buttons show their own bar at the bottom of the screen.
+**L1/R1** change tabs, and **B** or a tap outside closes it. It takes the colour of your stick
+lights. The volume buttons show their own bar at the bottom of the screen.
+
+The top shows the time, date and:
+
+- **Network:** Wi-Fi signal strength or Ethernet, off or not connected, and orange when there is no
+  internet.
+- **Bluetooth:** off, on, or connected (a dot either side).
+- **Battery:** a bolt while charging, and a plug when on power without charging, as with charging
+  separation.
 
 | Tab | What is in it |
 |---|---|
 | **Quick** | Wi-Fi and its networks, Bluetooth and its devices, USB connection notification, brightness, media, notification and alarm volume |
 | **Power** | Performance mode, fan (including a custom speed), charging separation, charging LED |
-| **Controls** | Controller style, L2/R2 mode, M1 and M2 buttons, joystick calibration and gamepad test, virtual mouse, vibration and its strength |
+| **Controls** | Controller style, L2/R2 mode, M1 and M2 buttons, joystick calibration and gamepad test, virtual mouse, vibration and its strength (a short buzz lets you try each level) |
 | **Display** | Saturation, force landscape, keep screen on, video output options, stick lights with colour and brightness |
 | **Apps** | Home launcher, all Odin settings, Android settings, Gaming Mode settings |
 
@@ -67,7 +85,7 @@ battery. The volume buttons show their own bar at the bottom of the screen.
 
 ## Game tab
 
-Shown only while a game is open, and coloured to match your stick lights.
+Shown only while a game is open, in orange.
 
 - **This game:** performance, fan, controller style and L2/R2 mode kept for each game. They apply
   while the game is in front and your usual settings come back when you leave.
@@ -110,14 +128,14 @@ Darkens the screen while the game keeps running. Press **A** three times, quickl
 
 - **One press** goes to your launcher. **Holding** it opens the control panel. The guide button on
   an external controller does the same.
-- **One app at a time** (on by default): pressing Home in an app closes it. Launchers and
-  Android and Odin settings are never closed, and apps with a background service, such as file
-  sync, keep running without their window.
-- **Ask before closing** (on by default): because unsaved progress is lost. **Cancel** or **B**
-  returns to the app.
-- **Recent apps** (with one app at a time off): press Home twice. Left and right choose, **A**
-  opens, up closes an app and **Close all** closes them all. By touch, tap to open and swipe up to
-  close.
+- **Close the game or app when I press Home** (on by default): only one thing runs at a time.
+  Launchers and Android and Odin settings are never closed, and apps with a background service,
+  such as file sync, keep running without their window.
+- **Ask me before closing it** (on by default): because unsaved progress is lost. **Cancel** or
+  **B** returns to the app.
+- **Recent apps** (off by default): press Home twice. Left and right choose, **A** opens, up closes
+  an app and **Close all** closes them all. By touch, tap to open and swipe up to close. With the
+  first switch on, there is rarely more than one app to show.
 
 | Ask before closing | Recent apps |
 |---|---|
@@ -126,16 +144,17 @@ Darkens the screen while the game keeps running. Press **A** three times, quickl
 ## Home screen
 
 The device boots into the home launcher you choose, such as ES-DE or the Odin Launcher. Or use the
-built-in **Handheld Launcher**: the time, date, network, battery and a grid of apps, made for the
+built-in **Game Mode Launcher**: the time, date, network, battery and a grid of apps, made for the
 d-pad. **A** opens an app; holding **A**, or **Start**, hides it or shows its info. Its look can be
 changed in settings.
 
-![Handheld Launcher](screenshots/launcher.jpg)
+![Game Mode Launcher](screenshots/launcher.jpg)
 
 ## Settings and app manager
 
-**Settings** covers kiosk mode, the home launcher, the home screen, the Home button, Wi-Fi sleep,
-running setup again and **Factory reset**, which puts the device back as it was before setup.
+**Settings** covers kiosk mode, the home launcher, the home screen, the Home button and Wi-Fi sleep.
+**Reset** has running setup again and **Factory reset**, which puts the device back as it was before
+setup. With the d-pad, **Right** from the menu goes to the top of the page.
 
 ![Settings](screenshots/settings.jpg)
 
@@ -143,6 +162,14 @@ The **app manager** turns off apps you do not use, grouped by how safe that is. 
 needs are locked.
 
 ![App manager](screenshots/app-manager.jpg)
+
+## Updates
+
+**Settings → About** has **Check for updates**, which looks at the releases here. When there is a
+newer one, its notes and a **Download and install** button appear. The app closes once it has
+installed; open it again as usual. The page also shows your version and the changelog.
+
+![About page](screenshots/about.jpg)
 
 ## Behind the scenes
 
@@ -160,7 +187,10 @@ needs are locked.
 ## Download and install
 
 Get the APK from [Releases](https://github.com/ZainAjam/GamingModeForAndroidHandhelds-releases/releases),
-install it, open it and follow setup. The current version is **1.1**.
+install it, open it and follow setup. The current version is **1.3**.
+
+Version 1.1 has no update button: download 1.3 and install it over your copy, once. Your settings are
+kept. From then on, update from **Settings → About**.
 
 If you have a test copy signed with a different key, remove it first: run **Factory reset** in its
 settings, then uninstall it.

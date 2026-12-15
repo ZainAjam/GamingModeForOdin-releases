@@ -64,15 +64,15 @@ The top shows the time, date and:
   internet. Left out while Wi-Fi is off.
 - **Bluetooth:** on, or connected (a dot either side). Left out while Bluetooth is off.
 - **Battery:** a bolt while charging, and a plug when on power without charging, as with charging
-  separation.
+  separation. With battery saver on, the icon turns amber with a plus.
 
 | Tab | What is in it |
 |---|---|
-| **Quick** | Wi-Fi and its networks, Bluetooth and its devices, USB connection notification, brightness, media, notification and alarm volume |
-| **Power** | Performance mode, fan (including a custom speed), charging separation, charging LED |
+| **Quick** | Airplane mode, Wi-Fi and its networks, Bluetooth and its devices, USB connection notification, Quick Share, brightness, media, notification and alarm volume, do not disturb |
+| **Power** | Performance mode, fan (including a custom speed), battery saver, charging separation, charging LED |
 | **Controls** | Controller style, L2/R2 mode, M1 and M2 buttons, joystick calibration and gamepad test, virtual mouse, vibration and its strength (a short buzz lets you try each level) |
-| **Display** | Saturation, force landscape, keep screen on, video output options, stick lights with colour, brightness and a switch each for the left and right stick and handle |
-| **Apps** | Home launcher, Android settings, Odin settings, Gaming Mode settings |
+| **Display** | Saturation, auto-rotate, force landscape, keep screen on, night light, dark theme, colour inversion, video output options, stick lights: brightness, and a switch, colour and saturation for each of the left and right stick and handle |
+| **Apps** | Home launcher, Android settings, Odin settings, Gaming mode settings |
 
 | Quick | Power |
 |---|---|
@@ -160,7 +160,7 @@ changed in settings.
 ## Settings and app manager
 
 **Settings** covers Fullscreen mode, the home launcher, the home screen, the Home button, app
-management and Wi-Fi sleep. Like the control panel, it takes the colour of your stick lights.
+management, the control panel (switch off any item of any tab) and Wi-Fi sleep. Like the control panel, it takes the colour of your stick lights.
 **Reset** has running setup again and **Factory reset**, which puts the device back as it was before
 setup. With the d-pad, **Right** from the menu goes to the top of the page.
 
@@ -197,9 +197,9 @@ installed; open it again as usual. The page also shows your version and the chan
 ## Download and install
 
 Get the APK from [Releases](https://github.com/ZainAjam/GamingModeForAndroidHandhelds-releases/releases),
-install it, open it and follow setup. The current version is **1.4**.
+install it, open it and follow setup. The current version is **1.5**.
 
-Version 1.1 has no update button: download 1.4 and install it over your copy, once. Your settings are
+Version 1.1 has no update button: download 1.5 and install it over your copy, once. Your settings are
 kept. From then on, update from **Settings → About**.
 
 If you have a test copy signed with a different key, remove it first: run **Factory reset** in its

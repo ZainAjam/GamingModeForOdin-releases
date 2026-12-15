@@ -82,9 +82,9 @@ The top shows the time, date and:
 |---|---|
 | ![Controls tab](screenshots/panel-controls.jpg) | ![Display tab](screenshots/panel-display.jpg) |
 
-| Apps |
-|---|
-| ![Apps tab](screenshots/panel-apps.jpg) |
+| Apps | Ambient LED pop-up |
+|---|---|
+| ![Apps tab](screenshots/panel-apps.jpg) | ![Ambient LED pop-up](screenshots/ambient-led.jpg) |
 
 ## Game tab
 

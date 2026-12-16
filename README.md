@@ -166,7 +166,9 @@ management, the control panel (switch off any item of any tab) and Wi-Fi sleep. 
 **Reset** has running setup again and **Factory reset**, which puts the device back as it was before
 setup. With the d-pad, **Right** from the menu goes to the top of the page.
 
-![Settings](screenshots/settings.jpg)
+| ![Settings](screenshots/settings.jpg) | ![Home launcher page](screenshots/settings-launcher.jpg) |
+|---|---|
+| ![Keyboard page](screenshots/settings-keyboard.jpg) | ![Gaming mode keyboard](screenshots/keyboard.jpg) |
 
 ![App management](screenshots/app-management.jpg)
 

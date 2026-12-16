@@ -21,7 +21,7 @@ the source code.
 ## Setup
 
 On first run, a few short steps turn the Odin into a console. Everything chosen here can be changed
-later, and setup can be run again from **Settings → Reset**. Choosing Game Mode Launcher adds a step
+later, and setup can be run again from **Settings → Reset**. Choosing Gaming mode launcher adds a step
 for how it looks.
 
 | What you get | Permissions, with the reason for each |
@@ -151,15 +151,17 @@ ends by itself if you leave the game.
 ## Home screen
 
 The device boots into the home launcher you choose, such as ES-DE or the Odin Launcher. Or use the
-built-in **Game Mode Launcher**: the time, date, network, battery and a grid of apps, made for the
+built-in **Gaming mode launcher**: the time, date, network, battery and a grid of apps, made for the
 d-pad. **A** opens an app; holding **A**, or **Start**, hides it or shows its info. Its look can be
 changed in settings.
 
-![Game Mode Launcher](screenshots/launcher.jpg)
+![Gaming mode launcher](screenshots/launcher.jpg)
 
 ## Settings and app manager
 
-**Settings** covers Fullscreen mode, the home launcher, the home screen, the Home button, app
+**Settings** covers Fullscreen mode, the home launcher and its home screen, the optional **Gaming mode
+keyboard** (made for the d-pad: **A** types, **X** backspace, **Y** space, **Start** Enter, hold **L2** for
+capitals; holding a key repeats it), the Home button, app
 management, the control panel (switch off any item of any tab) and Wi-Fi sleep. Like the control panel, it takes the colour of your stick lights.
 **Reset** has running setup again and **Factory reset**, which puts the device back as it was before
 setup. With the d-pad, **Right** from the menu goes to the top of the page.
@@ -197,9 +199,9 @@ installed; open it again as usual. The page also shows your version and the chan
 ## Download and install
 
 Get the APK from [Releases](https://github.com/ZainAjam/GamingModeForOdin-releases/releases),
-install it, open it and follow setup. The current version is **1.6**.
+install it, open it and follow setup. The current version is **1.7**.
 
-Version 1.1 has no update button: download 1.6 and install it over your copy, once. Your settings are
+Version 1.1 has no update button: download 1.7 and install it over your copy, once. Your settings are
 kept. From then on, update from **Settings → About**.
 
 If you have a test copy signed with a different key, remove it first: run **Factory reset** in its

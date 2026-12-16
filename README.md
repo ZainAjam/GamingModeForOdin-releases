@@ -163,6 +163,9 @@ changed in settings.
 keyboard** (made for the d-pad: **A** types, **X** backspace, **Y** space, **Start** Enter, hold **L2** for
 capitals; holding a key repeats it), the Home button, app
 management, the control panel (switch off any item of any tab) and Wi-Fi sleep. Like the control panel, it takes the colour of your stick lights.
+**Backup** saves the app's settings, the per-game choices and the key layouts to a file you choose and
+restores them later; it leaves out your GitHub access token and anything changed on the device itself
+(Odin settings, disabled apps, lights).
 **Reset** has running setup again and **Factory reset**, which puts the device back as it was before
 setup. With the d-pad, **Right** from the menu goes to the top of the page.
 
@@ -171,6 +174,8 @@ setup. With the d-pad, **Right** from the menu goes to the top of the page.
 | ![Settings](screenshots/settings.jpg) | ![Home launcher page](screenshots/settings-launcher.jpg) |
 | **Keyboard** page | The Gaming mode keyboard |
 | ![Keyboard page](screenshots/settings-keyboard.jpg) | ![Gaming mode keyboard](screenshots/keyboard.jpg) |
+| **Backup** page | |
+| ![Backup page](screenshots/settings-backup.jpg) | |
 
 ![App management](screenshots/app-management.jpg)
 
@@ -203,9 +208,9 @@ installed; open it again as usual. The page also shows your version and the chan
 ## Download and install
 
 Get the APK from [Releases](https://github.com/ZainAjam/GamingModeForOdin-releases/releases),
-install it, open it and follow setup. The current version is **1.7**.
+install it, open it and follow setup. The current version is **1.8**.
 
-Version 1.1 has no update button: download 1.7 and install it over your copy, once. Your settings are
+Version 1.1 has no update button: download 1.8 and install it over your copy, once. Your settings are
 kept. From then on, update from **Settings → About**.
 
 If you have a test copy signed with a different key, remove it first: run **Factory reset** in its
